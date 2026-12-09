@@ -27,7 +27,15 @@
 
 
 ---
+## 🟩 Commit Matrix
 
+<p align="center">
+  <img src="https://github-contributions-api.deno.dev/Peera-27.svg?scheme=green&bg=0D0208&no-legend=true&no-total=true" width="100%" alt="Matrix Commit Grid" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Peera-27&background=0D0208&border=008F11&stroke=008F11&ring=00FF41&fire=00FF41&currStreakNum=00FF41&sideNums=00FF41&currStreakLabel=00FF41&sideLabels=00C853&dates=008F11" width="100%" alt="Matrix Streak" />
+</p>
 
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:6366F1,100:0EA5E9&section=footer" width="100%" alt="footer" />
