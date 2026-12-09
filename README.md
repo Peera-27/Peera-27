@@ -27,10 +27,8 @@
 
 
 ---
-## 🟩 Commit Matrix
-
 <p align="center">
-  <img src="./profile-3d-contrib/profile-night-green.svg" width="100%" alt="Matrix Commit Grid" />
+  <img src="./github-matrix.svg" width="100%" alt="Matrix Commit Grid" />
 </p>
 
 <p align="center">
