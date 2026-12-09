@@ -1,0 +1,42 @@
+name: Matrix Contribution Grid
+
+on:
+  schedule:
+    - cron: "0 18 * * *" # อัปเดตอัตโนมัติทุกวัน
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: yoshi389111/github-profile-3d-contrib@latest
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SETTING_JSON: >
+            {
+              "type": "normal",
+              "fileName": "matrix-grid.svg",
+              "backgroundColor": "#0D0208",
+              "foregroundColor": "#00FF41",
+              "strongColor": "#00FF41",
+              "weakColor": "#003B00",
+              "radarColor": "#008F11",
+              "growingAnimation": true,
+              "contribColors": [
+                "#0D1F12",
+                "#003B00",
+                "#008F11",
+                "#00C853",
+                "#00FF41"
+              ]
+            }
+      - name: Commit & Push
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add matrix-grid.svg
+          git commit -m "update matrix grid" || exit 0
+          git push
